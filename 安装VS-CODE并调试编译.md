@@ -15,7 +15,7 @@ D:\MinGW\bin
 ## 安装 git 小乌龟
 ## 配置VS CODE
 参考：不再赘述
-[配置vs code](https://blog.csdn.net/qq_41746268/article/details/84262685?ops_request_misc=%257B%2522request%255Fid%2522%253A%2522160221130519724836707711%2522%252C%2522scm%2522%253A%252220140713.130102334..%2522%257D&request_id=160221130519724836707711&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~all~baidu_landing_v2~default-8-84262685.pc_first_rank_v2_rank_v28&utm_term=vscode%20gcc&spm=1018.2118.3001.4187)
+[配置vs code](https://www.cnblogs.com/yhjoker/p/9831671.html)
 ## GitHub注册个账号，可开启第一份代码的写作
 如果要ssh方式，需要先获取SSH KEYS<br/>
 参考
